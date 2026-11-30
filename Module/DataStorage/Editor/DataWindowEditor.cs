@@ -21,8 +21,8 @@ namespace VirtueSky.DataStorage
         [MenuItem("Sunflower2/Save Data", priority = 504)]
         public static void SaveData()
         {
-            GameData.Save();
-            Debug.Log($"<color=Green>Save data succeed</color>");
+            if (GameData.TrySave(force: true)) Debug.Log($"<color=Green>Save data succeed</color>");
+            else Debug.LogError("Save data failed");
         }
 
         [MenuItem("Sunflower2/Clear Path Data", priority = 502)]
