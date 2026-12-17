@@ -126,8 +126,8 @@ namespace VirtueSky.ControlPanel.Editor
                     ConstantPackage.PackageNameFirebaseApp, ConstantPackage.MaxVersionFirebaseApp);
                 CPUtility.DrawButtonInstallPackage("Install Google External Dependency Manager",
                     "Remove Google External Dependency Manager",
-                    ConstantPackage.PackageNameGGExternalDependencyManager,
-                    ConstantPackage.MaxVersionGGExternalDependencyManager);
+                    ConstantPackage.PackageNameUnityExternalDependencyManager,
+                    ConstantPackage.MaxVersionUnityExternalDependencyManager);
             }
 
             GUILayout.Space(10);
@@ -142,8 +142,8 @@ namespace VirtueSky.ControlPanel.Editor
                     ConstantPackage.PackageNameFirebaseApp, ConstantPackage.MaxVersionFirebaseApp);
                 CPUtility.DrawButtonInstallPackage("Install Google External Dependency Manager",
                     "Remove Google External Dependency Manager",
-                    ConstantPackage.PackageNameGGExternalDependencyManager,
-                    ConstantPackage.MaxVersionGGExternalDependencyManager);
+                    ConstantPackage.PackageNameUnityExternalDependencyManager,
+                    ConstantPackage.MaxVersionUnityExternalDependencyManager);
                 GUILayout.Space(10);
             }
         }

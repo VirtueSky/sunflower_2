@@ -54,10 +54,10 @@ namespace VirtueSky.ControlPanel.Editor
                 ConstantPackage.PackageNameFirebaseDatabase, ConstantPackage.MaxVersionFirebaseDatabase);
             CPUtility.DrawButtonInstallPackage("Install Firebase Auth", "Remove Firebase Auth",
                 ConstantPackage.PackageNameFirebaseAuth, ConstantPackage.MaxVersionFirebaseAuth);
-            CPUtility.DrawButtonInstallPackage("Install Google External Dependency Manager",
-                "Remove Google External Dependency Manager",
-                ConstantPackage.PackageNameGGExternalDependencyManager,
-                ConstantPackage.MaxVersionGGExternalDependencyManager);
+            CPUtility.DrawButtonInstallPackage("Install Unity External Dependency Manager",
+                "Remove Unity External Dependency Manager",
+                ConstantPackage.PackageNameUnityExternalDependencyManager,
+                ConstantPackage.MaxVersionUnityExternalDependencyManager);
             CPUtility.DrawButtonInstallPackage("Install Adjust", "Remove Adjust",
                 ConstantPackage.PackageNameAdjust, ConstantPackage.MaxVersionAdjust);
             CPUtility.DrawButtonInstallPackage("Install In App Purchasing", "Remove In App Purchasing",

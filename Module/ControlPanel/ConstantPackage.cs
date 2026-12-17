@@ -32,11 +32,9 @@
         public const string MaxVersionGGPlayCommon =
             "https://github.com/RageAgainstThePixel/com.google.play.common.git#1.9.2";
 
-        public const string PackageNameGGExternalDependencyManager =
-            "com.google.external-dependency-manager";
+        public const string PackageNameUnityExternalDependencyManager = "com.unity.external-dependency-manager";
 
-        public const string MaxVersionGGExternalDependencyManager =
-            "https://github.com/googlesamples/unity-jar-resolver.git?path=upm#v1.2.189";
+        public const string MaxVersionUnityExternalDependencyManager ="2.1.1";
 
         public const string PackageNameGGPlayReview = "com.google.play.review";
 

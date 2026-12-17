@@ -22,8 +22,8 @@ namespace VirtueSky.ControlPanel.Editor
                 ConstantPackage.PackageNameGGPlayCommon, ConstantPackage.MaxVersionGGPlayCommon);
             CPUtility.DrawButtonInstallPackage("Install Google External Dependency Manager",
                 "Remove Google External Dependency Manager",
-                ConstantPackage.PackageNameGGExternalDependencyManager,
-                ConstantPackage.MaxVersionGGExternalDependencyManager);
+                ConstantPackage.PackageNameUnityExternalDependencyManager,
+                ConstantPackage.MaxVersionUnityExternalDependencyManager);
 
             GUILayout.Space(10);
             CPUtility.DrawLineLastRectY(3, ConstantControlPanel.POSITION_X_START_CONTENT, position.width);
