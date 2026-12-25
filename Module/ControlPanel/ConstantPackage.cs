@@ -14,11 +14,11 @@
         public const string PackageNameAddressables = "com.unity.addressables";
         public const string MaxVersionAddressables = "2.7.4";
         public const string PackageNameLevelPlay = "com.unity.services.levelplay";
-        public const string MaxVersionLevelPlay = "9.5.1";
+        public const string MaxVersionLevelPlay = "9.7.1";
         public const string PackageNameAdmob = "com.google.ads.mobile";
 
         public const string VersionAdmob =
-            "https://github.com/googleads/googleads-mobile-unity.git?path=packages/com.google.ads.mobile#v11.6.0";
+            "https://github.com/googleads/googleads-mobile-unity.git?path=packages/com.google.ads.mobile#v11.8.0";
 
         #region Google Unity
 
@@ -47,38 +47,38 @@
         public const string PackageNameFirebaseApp = "com.google.firebase.app";
 
         public const string MaxVersionFirebaseApp =
-            "https://github.com/RageAgainstThePixel/com.google.firebase.app.git#13.16.0";
+            "https://github.com/RageAgainstThePixel/com.google.firebase.app.git#14.3.0";
 
         public const string PackageNameFirebaseRemoteConfig = "com.google.firebase.remote-config";
 
         public const string MaxVersionFirebaseRemoteConfig =
-            "https://github.com/RageAgainstThePixel/com.google.firebase.remote-config.git#13.16.0";
+            "https://github.com/RageAgainstThePixel/com.google.firebase.remote-config.git#14.3.0";
 
         public const string PackageNameFirebaseAnalytics = "com.google.firebase.analytics";
 
         public const string MaxVersionFirebaseAnalytics =
-            "https://github.com/RageAgainstThePixel/com.google.firebase.analytics.git#13.16.0";
+            "https://github.com/RageAgainstThePixel/com.google.firebase.analytics.git#14.3.0";
 
         public const string PackageNameFirebaseDatabase = "com.google.firebase.database";
 
         public const string MaxVersionFirebaseDatabase =
-            "https://github.com/RageAgainstThePixel/com.google.firebase.database.git#13.16.0";
+            "https://github.com/RageAgainstThePixel/com.google.firebase.database.git#14.3.0";
 
         public const string PackageNameFirebaseAuth = "com.google.firebase.auth";
 
         public const string MaxVersionFirebaseAuth =
-            "https://github.com/RageAgainstThePixel/com.google.firebase.auth.git#13.16.0";
+            "https://github.com/RageAgainstThePixel/com.google.firebase.auth.git#14.3.0";
 
         public const string PackageNameFirebaseCrashlytics = "com.google.firebase.crashlytics";
 
         public const string MaxVersionFirebaseCrashlytics =
-            "https://github.com/RageAgainstThePixel/com.google.firebase.crashlytics.git#13.16.0";
+            "https://github.com/RageAgainstThePixel/com.google.firebase.crashlytics.git#14.3.0";
 
         #endregion
 
         public const string PackageNameAdjust = "com.adjust.sdk";
 
-        public const string MaxVersionAdjust = "https://github.com/adjust/unity_sdk.git?path=Assets/Adjust#v5.8.0";
+        public const string MaxVersionAdjust = "https://github.com/adjust/unity_sdk.git?path=Assets/Adjust#v5.9.0";
         // public const string PackageNamePlayFab = "com.pancake.playfab";
         // public const string MaxVersionPlayFab =
         //     "https://github.com/pancake-llc/playfab.git#2.183.231124";
@@ -86,18 +86,18 @@
         public const string PackageNameAppFlyer = "appsflyer-unity-plugin";
 
         public const string MaxVersionAppFlyer =
-            "https://github.com/AppsFlyerSDK/appsflyer-unity-plugin.git?path=Assets/AppsFlyer#6.17.91";
+            "https://github.com/AppsFlyerSDK/appsflyer-unity-plugin.git?path=Assets/AppsFlyer#7.0.42";
 
 
         public const string PackageNameCoffeeUIEffect = "com.coffee.ui-effect";
 
         public const string MaxVersionCoffeeUIEffect =
-            "https://github.com/mob-sakai/UIEffect.git?path=Packages/src#5.11.7";
+            "https://github.com/mob-sakai/UIEffect.git?path=Packages/src#5.12.2";
 
         public const string PackageNameCoffeeUIParticle = "com.coffee.ui-particle";
 
         public const string MaxVersionCoffeeUIParticle =
-            "https://github.com/mob-sakai/ParticleEffectForUGUI.git#4.14.1";
+            "https://github.com/mob-sakai/ParticleEffectForUGUI.git#4.15.1";
 
         public const string PackageNameAppleSignIn = "com.lupidan.apple-signin-unity";
 
@@ -123,7 +123,7 @@
         public const string PackageNameUniTask = "com.cysharp.unitask";
 
         public const string MaxVersionUniTask =
-            "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#2.5.11";
+            "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask#2.5.12";
 
         public const string PackageNameBakingSheet = "com.cathei.bakingsheet";
 
